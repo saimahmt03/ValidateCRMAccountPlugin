@@ -1,0 +1,11 @@
+C:\Users\tosa\source\repos\ValidateCRMAccountPlugin\ValidateCRMAccountPlugin\bin\Debug\ValidateCRMAccountPlugin.dll
+C:\Users\tosa\source\repos\ValidateCRMAccountPlugin\ValidateCRMAccountPlugin\bin\Debug\ValidateCRMAccountPlugin.pdb
+C:\Users\tosa\source\repos\ValidateCRMAccountPlugin\ValidateCRMAccountPlugin\bin\Debug\Microsoft.Crm.Sdk.Proxy.dll
+C:\Users\tosa\source\repos\ValidateCRMAccountPlugin\ValidateCRMAccountPlugin\bin\Debug\Microsoft.Xrm.Sdk.dll
+C:\Users\tosa\source\repos\ValidateCRMAccountPlugin\ValidateCRMAccountPlugin\bin\Debug\Microsoft.Crm.Sdk.Proxy.xml
+C:\Users\tosa\source\repos\ValidateCRMAccountPlugin\ValidateCRMAccountPlugin\bin\Debug\Microsoft.Xrm.Sdk.xml
+C:\Users\tosa\source\repos\ValidateCRMAccountPlugin\ValidateCRMAccountPlugin\obj\Debug\ValidateCRMAccountPlugin.csproj.AssemblyReference.cache
+C:\Users\tosa\source\repos\ValidateCRMAccountPlugin\ValidateCRMAccountPlugin\obj\Debug\ValidateCRMAccountPlugin.csproj.CoreCompileInputs.cache
+C:\Users\tosa\source\repos\ValidateCRMAccountPlugin\ValidateCRMAccountPlugin\obj\Debug\Validate.9615ACED.Up2Date
+C:\Users\tosa\source\repos\ValidateCRMAccountPlugin\ValidateCRMAccountPlugin\obj\Debug\ValidateCRMAccountPlugin.dll
+C:\Users\tosa\source\repos\ValidateCRMAccountPlugin\ValidateCRMAccountPlugin\obj\Debug\ValidateCRMAccountPlugin.pdb
