@@ -1,0 +1,78 @@
+-------------------------
+PROJECT STRUCTURE       
+-------------------------
+ValidateCRMAccountPlugin
+│
+├── Plugins
+│   └── AccountPlugin.cs
+│
+├── Services
+│   └── AccountService.cs
+│
+├── Validators
+│   └── AccountValidator.cs
+│
+├── Models
+│   └── AccountModel.cs
+│
+├── Helpers
+│   └── EntityHelper.cs
+│
+├── Constants
+│   └── AccountFields.cs
+│
+└── Common
+    └── PluginContext.cs
+
+This is a scalable architecture that aligns well with SOLID principles and enterprise development practices. As your plugin grows—from a few validations to hundreds of lines of logic—you'll be able to extend it without turning Execute() into a large, difficult-to-maintain method.
+
+1. Plugins/AccountPlugin.cs		- Only communicates with CRM
+2. Common/PluginContext.cs		- Gets all CRM services in one place
+3. Services/AccountService.cs		- Contains business logic
+4. Validators/AccountValidator.cs	- Only validation
+5. Models/AccountModel.cs		- Business model
+6. Helpers/EntityHelper.cs		- Converts CRM Entity ↔ Model
+7. Constants/AccountFields.cs		- Avoids hard-coded strings
+
+
+Each folder has a single, clear purpose:
+-------------------------------------------------------------------------
+Folder		  |     Responsibility                                   |
+-------------------------------------------------------------------------
+Plugins		  |     CRM entry points (IPlugin) only			 |
+Common		  |     Shared CRM infrastructure (e.g., PluginContext)  |
+Services	  |     Business logic and workflows                     |
+Validators	  |     Validation rules                                 |
+Models		  |     Business/domain models                           |
+Helpers		  |     Mapping and utility functions                    |
+Constants	  |     Logical names, option sets, and other constants  |
+-------------------------------------------------------------------------
+
+--------------------
+FLOW OF EXECUTION
+--------------------
+CRM
+ │
+ ▼
+AccountPlugin
+ │
+ ▼
+PluginContext
+ │
+ ▼
+EntityHelper
+ │
+ ▼
+AccountModel
+ │
+ ▼
+AccountService
+ │
+ ▼
+AccountValidator
+ │
+ ▼
+EntityHelper
+ │
+ ▼
+CRM Entity
